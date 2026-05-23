@@ -1,1 +1,3 @@
 # CNV-MOMA
+
+**CNV-MOMA** (CNV-to-Multi-Omics Mediation Analysis) is an integrative proteogenomic computational framework designed to precisely identify functional cancer driver genes altered by copy number variations. By combining **high-dimensional mediation analysis** with **random forest**, CNV-MOMA bypasses the limitations of traditional transcript-centric tools to delineate the direct causal mechanisms linking genomic dosage alterations to patient survival phenotypes.
